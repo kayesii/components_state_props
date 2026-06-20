@@ -1,4 +1,5 @@
-# Welcome to your Expo app 👋
+# YT video link/ demo video
+https://youtube.com/shorts/PzBXBY3FBAI?si=ENvuc1tP8wn19Ox4
 
 This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
 
